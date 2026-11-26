@@ -1,0 +1,45 @@
+# Cached post-trained checkpoints. There is no local 8B-Instruct weight.
+# temperature is recorded as 0. generate() is called with do_sample false and
+# without a temperature argument, because this Transformers build rejects
+# temperature when sampling is off.
+# v2-unified-2 replies that obey the one-word instruction stop at 4 tokens.
+# 8 covers that completion and stops a derivation if one starts.
+models:
+  qwen4b:
+    alias: qwen4b
+    model_id: Qwen/Qwen3.5-4B
+    model_display_name: Qwen3.5-4B
+    model_path: /root/autodl-tmp/models/Qwen/Qwen3.5-4B
+    model_revision: modelscope-master-ed182e32
+    backend: transformers
+    device: cuda
+    dtype: bfloat16
+    trust_remote_code: false
+    max_new_tokens: 8
+    temperature: 0
+    top_p: null
+    do_sample: false
+    enable_thinking: false
+    batch_size: 1
+    seed: 20261116
+    timeout_seconds: 120
+    retry_limit: 2
+  qwen9b:
+    alias: qwen9b
+    model_id: Qwen/Qwen3.5-9B
+    model_display_name: Qwen3.5-9B
+    model_path: /root/autodl-tmp/models/Qwen/Qwen3.5-9B
+    model_revision: modelscope-master-460979c3
+    backend: transformers
+    device: cuda
+    dtype: bfloat16
+    trust_remote_code: false
+    max_new_tokens: 8
+    temperature: 0
+    top_p: null
+    do_sample: false
+    enable_thinking: false
+    batch_size: 1
+    seed: 20261116
+    timeout_seconds: 120
+    retry_limit: 2

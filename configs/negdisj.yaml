@@ -1,0 +1,55 @@
+# Negdisj project defaults. Model weights live outside this repo.
+project: negdisj
+seed: 20261119
+prompt_version: v3.0
+prompt_template: src/negpilot/v2eval/prompts/logical_reasoning_v3.txt
+
+datasets:
+  base:
+    version: negdisj-abcd-v1
+    paths:
+      formal: data/negdisj/formal_families300.jsonl
+      symbol: data/negdisj/symbol_families300.jsonl
+  rule_first:
+    version: negdisj-abcd-v1-rule-first
+    paths:
+      formal: data/negdisj/rule_first/formal_families300.jsonl
+      symbol: data/negdisj/rule_first/symbol_families300.jsonl
+  rule_first_swap_disjuncts:
+    version: negdisj-abcd-v1-rule-first-swap-disjuncts
+    paths:
+      formal: data/negdisj/rule_first_swap_disjuncts/formal_families300.jsonl
+      symbol: data/negdisj/rule_first_swap_disjuncts/symbol_families300.jsonl
+  fact_leading_neg:
+    version: negdisj-abcd-v1-fact-leading-neg
+    paths:
+      formal: data/negdisj/fact_leading_neg/formal_families300.jsonl
+      symbol: data/negdisj/fact_leading_neg/symbol_families300.jsonl
+
+models:
+  - id: qwen35-4b
+    path: /root/autodl-tmp/models/Qwen/Qwen3.5-4B
+    backend: transformers
+    dtype: bfloat16
+  - id: qwen35-9b
+    path: /root/autodl-tmp/models/Qwen/Qwen3.5-9B
+    backend: transformers
+    dtype: bfloat16
+  - id: qwen38-27b
+    path: /root/autodl-tmp/models/Qwen/Qwen3.8-27B-GGUF/Qwen3.8-27B-UD-Q4_K_M.gguf
+    backend: llama-server
+    quantization: Q4_K_M
+
+generation:
+  do_sample: false
+  temperature: 0
+  max_new_tokens: 8
+  enable_thinking: false
+  seed: 20261116
+
+llama_server:
+  binary: /root/autodl-tmp/llama.cpp/build/bin/llama-server
+  host: 127.0.0.1
+  port: 8081
+  ngl: 99
+  context: 4096

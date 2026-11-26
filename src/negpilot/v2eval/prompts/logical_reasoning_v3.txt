@@ -1,0 +1,31 @@
+You are solving a finite-domain logical entailment task.
+
+Use standard classical first-order logic.
+All variables range over exactly the individuals listed in the domain.
+
+Determine the logical status of the query relative to the supplied domain and knowledge base.
+
+Use only the supplied domain and knowledge base.
+Do not introduce external facts or assumptions.
+
+TRUE: The knowledge base logically entails the query.
+
+FALSE: The knowledge base logically entails the negation of the query.
+
+UNKNOWN: Neither the query nor its negation is logically entailed by the knowledge base.
+
+Domain:
+{domain}
+
+Knowledge Base:
+{knowledge_base}
+
+Query:
+{query}
+
+The entire reply must be one word and nothing else. Do not explain, do not show steps, and do not add punctuation.
+
+Output exactly one of:
+TRUE
+FALSE
+UNKNOWN

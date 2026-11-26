@@ -1,0 +1,119 @@
+{
+  "n": 1200,
+  "correct": 463,
+  "accuracy": 0.3858333333333333,
+  "macro_f1": 0.30755340845399687,
+  "invalid_output": 0,
+  "invalid_output_rate": 0.0,
+  "per_class": {
+    "TRUE": {
+      "support": 300,
+      "tp": 300,
+      "fp": 636,
+      "fn": 0,
+      "precision": 0.32051282051282054,
+      "recall": 1.0,
+      "f1": 0.48543689320388356,
+      "error_rate": 0.0
+    },
+    "FALSE": {
+      "support": 300,
+      "tp": 4,
+      "fp": 98,
+      "fn": 296,
+      "precision": 0.0392156862745098,
+      "recall": 0.013333333333333334,
+      "f1": 0.01990049751243781,
+      "error_rate": 0.9866666666666667
+    },
+    "UNKNOWN": {
+      "support": 600,
+      "tp": 159,
+      "fp": 3,
+      "fn": 441,
+      "precision": 0.9814814814814815,
+      "recall": 0.265,
+      "f1": 0.41732283464566927,
+      "error_rate": 0.735
+    }
+  },
+  "confusion": {
+    "TRUE": {
+      "TRUE": 300,
+      "FALSE": 0,
+      "UNKNOWN": 0,
+      "invalid_output": 0
+    },
+    "FALSE": {
+      "TRUE": 293,
+      "FALSE": 4,
+      "UNKNOWN": 3,
+      "invalid_output": 0
+    },
+    "UNKNOWN": {
+      "TRUE": 343,
+      "FALSE": 98,
+      "UNKNOWN": 159,
+      "invalid_output": 0
+    }
+  },
+  "macro_f1_note": "unweighted mean of TRUE, FALSE and UNKNOWN F1",
+  "accuracy_ci95": [
+    0.3586963982470448,
+    0.4136989069160263
+  ],
+  "by_case": {
+    "A": {
+      "n": 300,
+      "correct": 300,
+      "accuracy": 1.0,
+      "gold_label": "TRUE",
+      "predictions": {
+        "TRUE": 300,
+        "FALSE": 0,
+        "UNKNOWN": 0,
+        "invalid_output": 0
+      }
+    },
+    "B": {
+      "n": 300,
+      "correct": 0,
+      "accuracy": 0.0,
+      "gold_label": "UNKNOWN",
+      "predictions": {
+        "TRUE": 300,
+        "FALSE": 0,
+        "UNKNOWN": 0,
+        "invalid_output": 0
+      }
+    },
+    "C": {
+      "n": 300,
+      "correct": 159,
+      "accuracy": 0.53,
+      "gold_label": "UNKNOWN",
+      "predictions": {
+        "TRUE": 43,
+        "FALSE": 98,
+        "UNKNOWN": 159,
+        "invalid_output": 0
+      }
+    },
+    "D": {
+      "n": 300,
+      "correct": 4,
+      "accuracy": 0.013333333333333334,
+      "gold_label": "FALSE",
+      "predictions": {
+        "TRUE": 293,
+        "FALSE": 4,
+        "UNKNOWN": 3,
+        "invalid_output": 0
+      }
+    }
+  },
+  "families": {
+    "families": 300,
+    "families_all_correct": 0
+  }
+}

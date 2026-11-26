@@ -1,0 +1,1 @@
+{"sample_id": "f000265-B", "family_id": "f000265", "case_type": "B", "gold_label": "UNKNOWN", "model_id": "qwen35-9b", "attention_source": "eager", "generation_attention": "sdpa", "raw_output": "FALSE\n", "input_tokens": 200, "output_tokens": 4, "first_token_id": 29362, "latency_seconds": 0.21416613459587097, "predicted_label": "FALSE", "parse_status": "exact"}

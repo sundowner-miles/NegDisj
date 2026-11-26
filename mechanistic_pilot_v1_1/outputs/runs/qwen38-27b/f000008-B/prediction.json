@@ -1,0 +1,1 @@
+{"sample_id": "f000008-B", "family_id": "f000008", "case_type": "B", "gold_label": "UNKNOWN", "model_id": "qwen38-27b", "raw_output": "TRUE", "input_tokens": 200, "output_tokens": 2, "latency_seconds": 0.3681120276451111, "attention_source": "unavailable", "generation_attention": "llama-server", "predicted_label": "TRUE", "parse_status": "exact"}

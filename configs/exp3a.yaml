@@ -1,0 +1,15 @@
+experiment_id: exp3a
+phase_a_dir: data/experiments/exp3a/phase_a
+seed: 20261117
+pairs_per_feasible_cell: 5
+feasible_label_polarity:
+  - FALSE-POSITIVE
+  - TRUE-NEGATIVE
+structural_rejections:
+  - TRUE-POSITIVE
+  - FALSE-NEGATIVE
+depths: [1, 3, 5]
+negation_scope: ATOMIC_PREDICATE
+template_family: mt_atomic_position
+runs_models: false
+phase_a_allowed_for_tuning: false

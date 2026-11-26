@@ -1,0 +1,125 @@
+[
+  {
+    "label": "TRUE",
+    "context": "''",
+    "text": "TRUE",
+    "token_ids": [
+      19986
+    ],
+    "token_strings": [
+      "TRUE"
+    ],
+    "n_tokens": 1,
+    "single_token": true
+  },
+  {
+    "label": "TRUE",
+    "context": "' '",
+    "text": " TRUE",
+    "token_ids": [
+      7957
+    ],
+    "token_strings": [
+      "ĠTRUE"
+    ],
+    "n_tokens": 1,
+    "single_token": true
+  },
+  {
+    "label": "TRUE",
+    "context": "'\\n'",
+    "text": "\nTRUE",
+    "token_ids": [
+      198,
+      19986
+    ],
+    "token_strings": [
+      "Ċ",
+      "TRUE"
+    ],
+    "n_tokens": 2,
+    "single_token": false
+  },
+  {
+    "label": "FALSE",
+    "context": "''",
+    "text": "FALSE",
+    "token_ids": [
+      29362
+    ],
+    "token_strings": [
+      "FALSE"
+    ],
+    "n_tokens": 1,
+    "single_token": true
+  },
+  {
+    "label": "FALSE",
+    "context": "' '",
+    "text": " FALSE",
+    "token_ids": [
+      7585
+    ],
+    "token_strings": [
+      "ĠFALSE"
+    ],
+    "n_tokens": 1,
+    "single_token": true
+  },
+  {
+    "label": "FALSE",
+    "context": "'\\n'",
+    "text": "\nFALSE",
+    "token_ids": [
+      198,
+      29362
+    ],
+    "token_strings": [
+      "Ċ",
+      "FALSE"
+    ],
+    "n_tokens": 2,
+    "single_token": false
+  },
+  {
+    "label": "UNKNOWN",
+    "context": "''",
+    "text": "UNKNOWN",
+    "token_ids": [
+      49649
+    ],
+    "token_strings": [
+      "UNKNOWN"
+    ],
+    "n_tokens": 1,
+    "single_token": true
+  },
+  {
+    "label": "UNKNOWN",
+    "context": "' '",
+    "text": " UNKNOWN",
+    "token_ids": [
+      59322
+    ],
+    "token_strings": [
+      "ĠUNKNOWN"
+    ],
+    "n_tokens": 1,
+    "single_token": true
+  },
+  {
+    "label": "UNKNOWN",
+    "context": "'\\n'",
+    "text": "\nUNKNOWN",
+    "token_ids": [
+      198,
+      49649
+    ],
+    "token_strings": [
+      "Ċ",
+      "UNKNOWN"
+    ],
+    "n_tokens": 2,
+    "single_token": false
+  }
+]

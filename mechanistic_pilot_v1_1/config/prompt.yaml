@@ -1,0 +1,5 @@
+prompt_version: v3.0
+template_path: src/negpilot/v2eval/prompts/logical_reasoning_v3.txt
+max_new_tokens: 8
+do_sample: false
+enable_thinking: false

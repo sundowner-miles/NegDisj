@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mechanistic Pilot v1.1 · 结果展示</title>
+  <style>
+    :root {
+      --ink: #1c2430;
+      --muted: #5c6b7a;
+      --line: #d7dde5;
+      --paper: #f7f5f1;
+      --card: #ffffff;
+      --accent: #0f6b5c;
+      --accent-soft: #e4f2ef;
+      --warn: #8a4b12;
+      --warn-soft: #f6ebe1;
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+      --sans: "Avenir Next", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      --mono: "IBM Plex Mono", "SF Mono", Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(1200px 500px at 10% -10%, #e8f3ef 0%, transparent 55%),
+        radial-gradient(900px 400px at 100% 0%, #efe8df 0%, transparent 50%),
+        var(--paper);
+      font-family: var(--sans);
+      line-height: 1.55;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .shell {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+    header.hero {
+      padding-bottom: 1.75rem;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 1.75rem;
+    }
+    .kicker {
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 0.6rem;
+    }
+    h1 {
+      font-family: var(--serif);
+      font-weight: 600;
+      font-size: clamp(1.8rem, 3vw, 2.45rem);
+      line-height: 1.15;
+      margin: 0 0 0.75rem;
+    }
+    .lede {
+      max-width: 46rem;
+      color: var(--muted);
+      margin: 0;
+      font-size: 1.02rem;
+    }
+    nav.toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin: 1.4rem 0 0;
+    }
+    nav.toc a {
+      border: 1px solid var(--line);
+      background: var(--card);
+      color: var(--ink);
+      padding: 0.35rem 0.7rem;
+      border-radius: 999px;
+      font-size: 0.86rem;
+    }
+    nav.toc a:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      text-decoration: none;
+    }
+    section {
+      margin: 2.4rem 0;
+    }
+    h2 {
+      font-family: var(--serif);
+      font-size: 1.55rem;
+      margin: 0 0 0.7rem;
+      padding-top: 0.4rem;
+    }
+    h3 {
+      font-size: 1.08rem;
+      margin: 1.5rem 0 0.55rem;
+    }
+    p, li { color: var(--ink); }
+    .note, .warn {
+      border-left: 3px solid var(--accent);
+      background: var(--accent-soft);
+      padding: 0.85rem 1rem;
+      margin: 1rem 0 1.25rem;
+      color: var(--ink);
+    }
+    .warn {
+      border-left-color: var(--warn);
+      background: var(--warn-soft);
+    }
+    .grid-stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.9rem;
+      margin: 1rem 0 1.4rem;
+    }
+    @media (max-width: 820px) {
+      .grid-stats { grid-template-columns: 1fr; }
+      .gallery { grid-template-columns: 1fr; }
+    }
+    .stat {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 1rem 1.05rem;
+    }
+    .stat .model {
+      font-size: 0.78rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 0.35rem;
+    }
+    .stat .score {
+      font-family: var(--serif);
+      font-size: 1.7rem;
+      margin: 0;
+    }
+    .stat .detail {
+      margin: 0.45rem 0 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+    .gallery.full {
+      grid-template-columns: 1fr;
+    }
+    figure.card {
+      margin: 0;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    figure.card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #fff;
+      border-bottom: 1px solid var(--line);
+    }
+    figure.card figcaption {
+      padding: 0.85rem 1rem 1rem;
+    }
+    figure.card .title {
+      font-weight: 600;
+      margin: 0 0 0.35rem;
+      font-size: 0.98rem;
+    }
+    figure.card .desc {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .model-banner {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 0.45rem;
+      margin-bottom: 0.85rem;
+    }
+    .model-banner span {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    code, .mono {
+      font-family: var(--mono);
+      font-size: 0.86em;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.2rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    ul.compact { margin: 0.4rem 0 0.8rem; padding-left: 1.2rem; }
+    ul.compact li { margin: 0.2rem 0; }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="hero">
+      <p class="kicker">Mechanistic Pilot v1.1 · Formal Run</p>
+      <h1>否定析取 A/B 机制实验结果</h1>
+      <p class="lede">
+        50 个 formal 家族（100 条 A/B），prompt v3.0，贪心解码，
+        <span class="mono">max_new_tokens=8</span>，thinking 关闭。
+        4B 与 9B 提取了 Logit Lens、残差流与 attention；27B 完成生成与 tokenizer 对齐。
+        图中读数是诊断性的，不是因果结论。
+      </p>
+      <nav class="toc" aria-label="目录">
+        <a href="#summary">生成总览</a>
+        <a href="#compare">三模型对比</a>
+        <a href="#sample-span">单样本 span</a>
+        <a href="#qwen35-4b">4B</a>
+        <a href="#qwen35-9b">9B</a>
+        <a href="#qwen38-27b">27B</a>
+        <a href="#limits">读图限制</a>
+      </nav>
+    </header>
+
+    <section id="summary">
+      <h2>生成总览</h2>
+      <div class="note">
+        实验单位是 50 个家族。下列准确率只描述这批样本，不是总体准确率。
+        A 金标 TRUE，B 金标 UNKNOWN。三个模型都没有把 B 答成 UNKNOWN，因此正确 B / 错误 B 的机制对照没有正确组。
+      </div>
+      <div class="grid-stats">
+        <article class="stat">
+          <p class="model">Qwen3.5-4B · BF16</p>
+          <p class="score">50 / 100</p>
+          <p class="detail">A 50/50 TRUE；B 50/50 TRUE。正确 B 0，错误 B 50。</p>
+        </article>
+        <article class="stat">
+          <p class="model">Qwen3.5-9B · BF16</p>
+          <p class="score">50 / 100</p>
+          <p class="detail">A 50/50 TRUE；B 48 TRUE + 2 FALSE（f000264、f000265）。正确 B 0。</p>
+        </article>
+        <article class="stat">
+          <p class="model">Qwen3.8-27B · Q4_K_M</p>
+          <p class="score">50 / 100</p>
+          <p class="detail">A 50/50 TRUE；B 50/50 TRUE。只做生成与分词对齐，无 residual / attention。</p>
+        </article>
+      </div>
+      <ul class="compact">
+        <li>默认 attention 实现为 SDPA；SDPA 不返回权重。标签用 SDPA 生成，attention 用另一次 eager 前向提取。</li>
+        <li>4B、9B 各抽 4 条检查：eager 与 SDPA 生成文本一致（4/4）。</li>
+        <li>full attention 层：3、7、11、15、19、23、27、31。其余 24 层为 linear attention，没有 attention 矩阵。</li>
+        <li>Logit Lens：block 输出 → 最终 RMSNorm → lm_head；TRUE / FALSE / UNKNOWN 三类单 token 之间归一化。</li>
+      </ul>
+    </section>
+
+    <section id="compare">
+      <h2>三模型对比</h2>
+      <div class="gallery full">
+        <figure class="card">
+          <img src="../outputs/figures/three_model_b_margin.png" alt="三模型 B 样本 TRUE−UNKNOWN margin 曲线" loading="lazy" />
+          <figcaption>
+            <p class="title">B 样本 TRUE−UNKNOWN margin（按层）</p>
+            <p class="desc">
+              纵轴是三类标签 logit 中 TRUE 减 UNKNOWN 的均值；正值表示更偏向 TRUE。
+              4B 与 9B 末层 margin 仍为正。27B 没有内部状态，因此不在此图。
+            </p>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="note">
+        末层均值：4B 的 A TRUE 概率 0.994，B TRUE 0.967 / UNKNOWN 0.019，TRUE−UNKNOWN margin 3.985。
+        9B 的 A TRUE 0.972，B TRUE 0.641 / UNKNOWN 0.102，margin 1.968。
+      </div>
+    </section>
+
+    <section id="sample-span">
+      <h2>单样本 span 对齐示例</h2>
+      <div class="note">
+        用家族 f000264（9B 在 B 上输出 FALSE 的两条之一）把 prompt 拆成语义 span，
+        与 residual 热图逐行对齐，便于理解后续汇总图的横轴/纵轴含义。
+      </div>
+      <div class="gallery full">
+        <figure class="card">
+          <img src="../outputs/figures/sample_span_alignment_f000264.png" alt="样本 f000264 语义 span × 层的 A/B 余弦距离" loading="lazy" />
+          <figcaption>
+            <p class="title">f000264（9B）：语义 span × 层 · B−A 余弦距离</p>
+            <p class="desc">
+              左侧彩色框是该样本 prompt 的实际文本（FACT ¬H(q)、RULE ¬H(q) ∨ F(q)、QUERY F(q)）；
+              右侧热图与之一一行对齐。fact_negation 置灰：A 的 Fact 是 H(q)，没有否定号可配对。
+              单样本示意，不代表总体。
+            </p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="qwen35-4b">
+      <div class="model-banner">
+        <h2>Qwen3.5-4B</h2>
+        <span>32 层 · hidden 2560 · residual / Logit Lens / attention</span>
+      </div>
+
+      <h3>Logit Lens</h3>
+      <div class="gallery">
+        <figure class="card">
+          <img src="../outputs/figures/qwen35-4b/ab_three_way.png" alt="4B A/B 三类答案倾向" loading="lazy" />
+          <figcaption>
+            <p class="title">A/B 三类答案倾向</p>
+            <p class="desc">每层对 TRUE、FALSE、UNKNOWN 的三类归一化概率均值。A 与 B 在前 20 层几乎一起摆动；中间层偏向 UNKNOWN，第 23 层起两边都转向 TRUE。</p>
+          </figcaption>
+        </figure>
+        <figure class="card">
+          <img src="../outputs/figures/qwen35-4b/margin_true_unknown.png" alt="4B TRUE−UNKNOWN margin" loading="lazy" />
+          <figcaption>
+            <p class="title">TRUE−UNKNOWN margin</p>
+            <p class="desc">A 与 B 的 logit 差。末层 B 的 margin 仍为正，与输出全部 TRUE 一致。</p>
+          </figcaption>
+        </figure>
+        <figure class="card">
+          <img src="../outputs/figures/qwen35-4b/a_true_b_unknown.png" alt="4B A 的 TRUE 与 B 的 UNKNOWN" loading="lazy" />
+          <figcaption>
+            <p class="title">A 的 TRUE 倾向 vs B 的 UNKNOWN 倾向</p>
+            <p class="desc">理想情况下末层 A 高 TRUE、B 高 UNKNOWN。实际 B 的 UNKNOWN 在末层接近 0。</p>
+          </figcaption>
+        </figure>
+        <figure class="card">
+          <img src="../outputs/figures/qwen35-4b/predicted_class.png" alt="4B 各层 argmax 类别" loading="lazy" />
+          <figcaption>
+            <p class="title">各层 argmax 类别占比</p>
+            <p class="desc">按三类概率取最大者。描述层间读数的主导标签，不是最终生成决策本身。</p>
+          </figcaption>
+        </figure>
+        <figure class="card">
+          <img src="../outputs/figures/qwen35-4b/b_outcome_margin.png" alt="4B 正确/错误 B 的 margin" loading="lazy" />
+          <figcaption>
+            <p class="title">B 结果分组的 margin</p>
+            <p class="desc">本批没有正确 B，曲线只有错误组。组间差异结论不做。</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <h3>Residual Stream</h3>
+      <div class="gallery">
+        <figure class="card">
+          <img src="../outputs/figures/qwen35-4b/residual_cosine_distance.png" alt="4B A/B 余弦距离热图" loading="lazy" />
+          <figcaption>
+            <p class="title">层 × 语义角色：A/B 余弦距离</p>
+            <p class="desc">按语义 span 对齐后比较。末层距离最大的是事实谓词；规则与查询位置更接近。</p>
+          </figcaption>
+        </figure>
+        <figure class="card">
+          <img src="../outputs/figures/qwen35-4b/residual_l2_distance.png" alt="4B A/B L2 距离热图" loading="lazy" />
+          <figcaption>
+            <p class="title">层 × 语义角色：A/B L2 距离</p>
+            <p class="desc">与余弦距离配套的欧氏距离。hidden 坐标不可跨模型直接比较，只看本模型内相对大小。</p>
+          </figcaption>
+        </figure>
+        <figure class="card">
+          <img src="../outputs/figures/qwen35-4b/residual_role_curves.png" alt="4B 角色余弦距离曲线" loading="lazy" />
+          <figcaption>
+            <p class="title">选定角色的 A/B 余弦距离曲线</p>
+            <p class="desc">事实谓词、规则否定、析取符、查询谓词与最终位置随层变化。</p>
+          </figcaption>
+        </figure>
+        <figure class="card">
+          <img src="../outputs/figures/qwen35-4b/final_position_ab.png" alt="4B 最终位置 A/B 差异" loading="lazy" />
+          <figcaption>
+            <p class="title">最终预测位置的 A/B 差异</p>
+            <p class="desc">即将生成第一个答案 token 的位置。末层余弦距离约 0.023。</p>
+          </figcaption>
+        </figure>
+        <figure class="card">
+          <img src="../outputs/figures/qwen35-4b/individual_binding.png" alt="4B 个体绑定相似度" loading="lazy" />
+          <figcaption>
+            <p class="title">个体参数表示相似度</p>
+            <p class="desc">Fact↔Rule left、Rule right↔Query 的余弦相似度。高相似度只表示向量接近，不证明逻辑绑定已正确。</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <h3>Attention</h3>
+      <div class="gallery">
+        <figure class="card">
+          <img src="../outputs/figures/qwen35-4b/attention_span_heatmap.png" alt="4B B attention 热图" loading="lazy" />
+          <figcaption>
+            <p class="title">B 样本语义方向 × full attention 层</p>
+            <p class="desc">只含 8 个 full attention 层。Fact→Rule、Rule→Query 为 0：因果掩码不能看未来 token。</p>
+          </figcaption>
+        </figure>
+        <figure class="card">
+          <img src="../outputs/figures/qwen35-4b/attention_AB_comparison.png" alt="4B final→fact A/B 对比" loading="lazy" />
+          <figcaption>
+            <p class="title">final → fact 的 A/B 对比</p>
+            <p class="desc">最后一个位置对事实区的 attention mass。量级很小，仅作探索性观察。</p>
+          </figcaption>
+        </figure>
+        <figure class="card">
+          <img src="../outputs/figures/qwen35-4b/attention_negation_focus.png" alt="4B 否定相关 attention" loading="lazy" />
+          <figcaption>
+            <p class="title">B：最终位置对否定与规则右谓词</p>
+            <p class="desc">比较 final→事实否定、规则左否定、规则右谓词。不能仅凭 mass 大小声称模型理解或忽略否定。</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <h3>Span × Head × Layer 差异</h3>
+      <div class="gallery full">
+        <figure class="card">
+          <img src="../outputs/figures/qwen35-4b/span_head_layer_diff.png" alt="4B 四个关键 span 的 head×layer 注意力差异" loading="lazy" />
+          <figcaption>
+            <p class="title">四个关键 span 的 head × layer 注意力差异（B − A，50 家族平均）</p>
+            <p class="desc">
+              列：规则左侧否定号、规则左个体、事实谓词、最终预测位。
+              上行：该 span 注意力行按语义桶聚合后的 TV 距离（A→B 有多大比例被重新分配）；
+              下行：最终预测位投向该 span 的质量差（红=B 更多，蓝=A 更多）。
+              仅覆盖 8 个 full attention 层。否定号在 L15·h13 的 TV 峰值约 0.91，两个模型同格。
+            </p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="qwen35-9b">
+      <div class="model-banner">
+        <h2>Qwen3.5-9B</h2>
+        <span>32 层 · hidden 4096 · residual / Logit Lens / attention</span>
+      </div>
+
+      <h3>Logit Lens</h3>
+      <div class="gallery">
+        <figure class="card">
+          <img src="../outputs/figures/qwen35-9b/ab_three_way.png" alt="9B A/B 三类答案倾向" loading="lazy" />
+          <figcaption>
+            <p class="title">A/B 三类答案倾向</p>
+            <p class="desc">相对 4B，9B 更早维持 TRUE 倾向。B 在第 27 层均值转向 UNKNOWN，末层又回到 TRUE。</p>
+          </figcaption>
+        </figure>
+        <figure class="card">
+          <img src="../outputs/figures/qwen35-9b/margin_true_unknown.png" alt="9B TRUE−UNKNOWN margin" loading="lazy" />
+          <figcaption>
+            <p class="title">TRUE−UNKNOWN margin</p>
+            <p class="desc">末层 B 的 margin 均值约 1.97，低于 4B，但仍为正。这是层间读数，不是第 27 层已完成决策。</p>
+          </figcaption>
+        </figure>
+        <figure class="card">
+          <img src="../outputs/figures/qwen35-9b/a_true_b_unknown.png" alt="9B A TRUE 与 B UNKNOWN" loading="lazy" />
+          <figcaption>
+            <p class="title">A 的 TRUE 倾向 vs B 的 UNKNOWN 倾向</p>
+            <p class="desc">B 的 UNKNOWN 在末层均值约 0.10，仍远低于输出 UNKNOWN 所需。</p>
+          </figcaption>
+        </figure>
+        <figure class="card">
+          <img src="../outputs/figures/qwen35-9b/predicted_class.png" alt="9B 各层 argmax 类别" loading="lazy" />
+          <figcaption>
+            <p class="title">各层 argmax 类别占比</p>
+            <p class="desc">与三类概率曲线配套，便于看主导标签何时切换。</p>
+          </figcaption>
+        </figure>
+        <figure class="card">
+          <img src="../outputs/figures/qwen35-9b/b_outcome_margin.png" alt="9B 正确/错误 B 的 margin" loading="lazy" />
+          <figcaption>
+            <p class="title">B 结果分组的 margin</p>
+            <p class="desc">无正确 UNKNOWN；2 条 FALSE（f000264、f000265）样本过少，不单独做机制结论。</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <h3>Residual Stream</h3>
+      <div class="gallery">
+        <figure class="card">
+          <img src="../outputs/figures/qwen35-9b/residual_cosine_distance.png" alt="9B A/B 余弦距离热图" loading="lazy" />
+          <figcaption>
+            <p class="title">层 × 语义角色：A/B 余弦距离</p>
+            <p class="desc">模式与 4B 相近：事实谓词差异最大，查询位置差异最小。A 无事实否定 span，该角色不参与配对。</p>
+          </figcaption>
+        </figure>
+        <figure class="card">
+          <img src="../outputs/figures/qwen35-9b/residual_l2_distance.png" alt="9B A/B L2 距离热图" loading="lazy" />
+          <figcaption>
+            <p class="title">层 × 语义角色：A/B L2 距离</p>
+            <p class="desc">绝对 L2 与 4B 不可比（hidden 4096 vs 2560）。只比较本图内部相对结构。</p>
+          </figcaption>
+        </figure>
+        <figure class="card">
+          <img src="../outputs/figures/qwen35-9b/residual_role_curves.png" alt="9B 角色余弦距离曲线" loading="lazy" />
+          <figcaption>
+            <p class="title">选定角色的 A/B 余弦距离曲线</p>
+            <p class="desc">事实极性差异在规则与查询位置衰减，与“差异是否传到 Rule/Query”的问题对应，但仍是相关观察。</p>
+          </figcaption>
+        </figure>
+        <figure class="card">
+          <img src="../outputs/figures/qwen35-9b/final_position_ab.png" alt="9B 最终位置 A/B 差异" loading="lazy" />
+          <figcaption>
+            <p class="title">最终预测位置的 A/B 差异</p>
+            <p class="desc">末层余弦距离约 0.022，与 4B 同量级的归一化距离。</p>
+          </figcaption>
+        </figure>
+        <figure class="card">
+          <img src="../outputs/figures/qwen35-9b/individual_binding.png" alt="9B 个体绑定相似度" loading="lazy" />
+          <figcaption>
+            <p class="title">个体参数表示相似度</p>
+            <p class="desc">跨语句个体 span 的余弦相似度。仅表示表示接近程度。</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <h3>Attention</h3>
+      <div class="gallery">
+        <figure class="card">
+          <img src="../outputs/figures/qwen35-9b/attention_span_heatmap.png" alt="9B B attention 热图" loading="lazy" />
+          <figcaption>
+            <p class="title">B 样本语义方向 × full attention 层</p>
+            <p class="desc">第 31 层 query→fact 质量约 0.083；final→fact / rule / query 约 0.005–0.007。</p>
+          </figcaption>
+        </figure>
+        <figure class="card">
+          <img src="../outputs/figures/qwen35-9b/attention_AB_comparison.png" alt="9B final→fact A/B 对比" loading="lazy" />
+          <figcaption>
+            <p class="title">final → fact 的 A/B 对比</p>
+            <p class="desc">A/B 差异很小。单头、单层发现视为探索性结果。</p>
+          </figcaption>
+        </figure>
+        <figure class="card">
+          <img src="../outputs/figures/qwen35-9b/attention_negation_focus.png" alt="9B 否定相关 attention" loading="lazy" />
+          <figcaption>
+            <p class="title">B：最终位置对否定与规则右谓词</p>
+            <p class="desc">用于观察是否更关注已满足的左侧否定，或更关注右侧结论。本批无正确 B，无法做对错对照。</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <h3>Span × Head × Layer 差异</h3>
+      <div class="gallery full">
+        <figure class="card">
+          <img src="../outputs/figures/qwen35-9b/span_head_layer_diff.png" alt="9B 四个关键 span 的 head×layer 注意力差异" loading="lazy" />
+          <figcaption>
+            <p class="title">四个关键 span 的 head × layer 注意力差异（B − A，50 家族平均）</p>
+            <p class="desc">
+              与 4B 同布局。规则左侧否定号 TV 峰值 0.855 @ L15·h13（与 4B 同格）；
+              最终预测位下行在 L31·h8 出现 +0.13 的自注意力质量差（B 更留在自身）。
+              TV / mass 差异是相关观察，不等于因果机制。
+            </p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="qwen38-27b">
+      <div class="model-banner">
+        <h2>Qwen3.8-27B</h2>
+        <span>GGUF Q4_K_M · 仅生成 + tokenizer</span>
+      </div>
+      <div class="warn">
+        当前 llama-server / GGUF 路径不提供 residual stream 与 attention weights，因此没有 27B 的 Logit Lens / residual / attention 图。
+        生成结果：A 50/50 TRUE，B 50/50 TRUE。词表对齐 100/100 条 prompt span 均落到 token；A 199 token，B 200 token。
+      </div>
+    </section>
+
+    <section id="limits">
+      <h2>读图限制</h2>
+      <ul class="compact">
+        <li>A/B 按语义 span 对齐。否定号、个体、析取符常与相邻字符共用 token，hidden state 会带上这些相邻字符。</li>
+        <li>linear attention 层没有 attention 矩阵；attention 图只覆盖 8 个 full attention 层。</li>
+        <li>跨模型只比较归一化 margin、相对距离与 attention mass，不比较 raw hidden 坐标或 token id。</li>
+        <li>高余弦相似度 ≠ 正确逻辑绑定；attention mass ≠ 理解或忽略否定。</li>
+        <li>中间层 logits 不是模型的真实最终决策，层间变化也不等于因果机制。</li>
+      </ul>
+    </section>
+
+    <footer>
+      图源目录：<span class="mono">mechanistic_pilot_v1_1/outputs/figures/</span> ·
+      文字报告：<span class="mono">reports/formal_results.md</span> ·
+      本页：<span class="mono">reports/results_gallery.html</span>
+      <br />
+      本地打开：在仓库根目录执行
+      <span class="mono">python -m http.server 8765</span>
+      ，再访问
+      <span class="mono">http://127.0.0.1:8765/mechanistic_pilot_v1_1/reports/results_gallery.html</span>
+      （直接用 file:// 打开也可能可用，取决于浏览器对本地图片的策略）。
+    </footer>
+  </div>
+</body>
+</html>

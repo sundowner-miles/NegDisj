@@ -1,0 +1,37 @@
+{
+  "model_id": "qwen35-4b",
+  "full_attention_layers": [
+    3,
+    7,
+    11,
+    15,
+    19,
+    23,
+    27,
+    31
+  ],
+  "n_heads": 16,
+  "target_spans": [
+    "rule_left_negation",
+    "rule_left_individual",
+    "fact_predicate",
+    "final"
+  ],
+  "buckets": [
+    "fact_negation",
+    "fact_predicate",
+    "fact_individual",
+    "rule_left_negation",
+    "rule_left_predicate",
+    "rule_left_individual",
+    "rule_operator",
+    "rule_right_predicate",
+    "rule_right_individual",
+    "query_predicate",
+    "query_individual",
+    "final",
+    "context"
+  ],
+  "attention": "eager",
+  "note": "out_mass rows are distributions over key buckets; in_final is mass from the final position"
+}

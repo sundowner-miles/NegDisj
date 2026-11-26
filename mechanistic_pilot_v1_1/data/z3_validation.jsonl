@@ -1,0 +1,100 @@
+{"sample_id": "f000291-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000291-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000258-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000258-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000121-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000121-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000196-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000196-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000018-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000018-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000031-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000031-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000198-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000198-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000008-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000008-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000087-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000087-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000223-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000223-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000254-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000254-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000252-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000252-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000116-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000116-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000185-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000185-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000153-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000153-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000204-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000204-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000270-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000270-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000133-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000133-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000264-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000264-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000241-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000241-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000144-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000144-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000172-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000172-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000070-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000070-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000200-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000200-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000265-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000265-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000188-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000188-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000114-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000114-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000283-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000283-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000142-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000142-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000298-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000298-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000112-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000112-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000108-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000108-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000206-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000206-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000134-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000134-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000030-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000030-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000051-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000051-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000230-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000230-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000176-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000176-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000234-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000234-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000095-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000095-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000093-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000093-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000152-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000152-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000201-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000201-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000135-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000135-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000094-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000094-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000275-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000275-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000290-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000290-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000065-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000065-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000217-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000217-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}
+{"sample_id": "f000294-A", "z3_label": "TRUE", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": false}
+{"sample_id": "f000294-B", "z3_label": "UNKNOWN", "matches_stored": true, "kb_satisfiable": true, "query_satisfiable": true, "negated_query_satisfiable": true, "query_model_true": true, "query_model_false": true}

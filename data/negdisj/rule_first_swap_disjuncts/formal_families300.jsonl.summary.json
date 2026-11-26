@@ -1,0 +1,19 @@
+{
+  "generator_version": "negdisj-abcd-v1-rule-first-swap-disjuncts",
+  "source": "/root/autodl-tmp/negation-pilot/data/negdisj/rule_first/formal_families300.jsonl",
+  "rows": 1200,
+  "families": 300,
+  "labels": {
+    "TRUE": 300,
+    "UNKNOWN": 600,
+    "FALSE": 300
+  },
+  "cases": {
+    "A": 300,
+    "B": 300,
+    "C": 300,
+    "D": 300
+  },
+  "kb_order": "rule_then_fact",
+  "disjunct_order": "swapped"
+}

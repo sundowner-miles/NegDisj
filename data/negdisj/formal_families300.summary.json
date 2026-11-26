@@ -1,0 +1,87 @@
+{
+  "generated_families": 300,
+  "generated_samples": 1200,
+  "attempts": 305,
+  "accepted_families": 300,
+  "rejected_families": 5,
+  "rejection_reasons": {
+    "duplicate_surface": 5
+  },
+  "rejected": [
+    {
+      "attempt": 128,
+      "symbol_mapping": {
+        "W": "F",
+        "M": "S",
+        "n": "o"
+      },
+      "reasons": [
+        "duplicate_surface"
+      ]
+    },
+    {
+      "attempt": 165,
+      "symbol_mapping": {
+        "W": "T",
+        "M": "X",
+        "n": "o"
+      },
+      "reasons": [
+        "duplicate_surface"
+      ]
+    },
+    {
+      "attempt": 252,
+      "symbol_mapping": {
+        "W": "X",
+        "M": "Y",
+        "n": "a"
+      },
+      "reasons": [
+        "duplicate_surface"
+      ]
+    },
+    {
+      "attempt": 264,
+      "symbol_mapping": {
+        "W": "G",
+        "M": "H",
+        "n": "v"
+      },
+      "reasons": [
+        "duplicate_surface"
+      ]
+    },
+    {
+      "attempt": 302,
+      "symbol_mapping": {
+        "W": "T",
+        "M": "X",
+        "n": "o"
+      },
+      "reasons": [
+        "duplicate_surface"
+      ]
+    }
+  ],
+  "case_counts": {
+    "A": 300,
+    "B": 300,
+    "C": 300,
+    "D": 300
+  },
+  "label_counts": {
+    "TRUE": 300,
+    "FALSE": 300,
+    "UNKNOWN": 600
+  },
+  "z3_verification_rate": 1.0,
+  "pair_audit_pass_rate": 1.0,
+  "solver": "z3",
+  "solver_version": "5.4.1",
+  "seed": 20261119,
+  "surface": "formal",
+  "generator_version": "negdisj-abcd-v1",
+  "template_version": "negdisj-abcd-v1",
+  "global_audit_passed": true
+}

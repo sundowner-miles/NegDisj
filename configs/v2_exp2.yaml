@@ -1,0 +1,8 @@
+experiment_id: exp2
+public_path: data/v2.0/experiment_2_criticality/phase_b/public.jsonl
+gold_path: data/v2.0/experiment_2_criticality/phase_b/gold.jsonl
+audit_path: data/v2.0/experiment_2_criticality/phase_b/pair_audit.json
+group_field: pair_id
+expected_samples: 800
+expected_groups: 400
+phase_a_allowed_for_tuning: false

@@ -1,0 +1,1 @@
+{"sample_id": "f000116-A", "family_id": "f000116", "case_type": "A", "gold_label": "TRUE", "model_id": "qwen35-4b", "attention_source": "eager", "generation_attention": "sdpa", "raw_output": "TRUE\n", "input_tokens": 199, "output_tokens": 4, "first_token_id": 19986, "latency_seconds": 0.20377179235219955, "predicted_label": "TRUE", "parse_status": "exact"}

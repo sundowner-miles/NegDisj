@@ -1,0 +1,9 @@
+experiment_id: exp4
+public_path: data/v2.0/experiment_4_reasoning_depth/phase_b/public.jsonl
+gold_path: data/v2.0/experiment_4_reasoning_depth/phase_b/gold.jsonl
+audit_path: data/v2.0/experiment_4_reasoning_depth/phase_b/matched_set_audit.json
+group_field: set_id
+expected_samples: 600
+expected_groups: 200
+phase_a_allowed_for_tuning: false
+status: READY

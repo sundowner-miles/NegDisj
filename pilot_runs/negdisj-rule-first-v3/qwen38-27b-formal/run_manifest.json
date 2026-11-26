@@ -1,0 +1,21 @@
+{
+  "model_id": "Qwen3.8-27B-UD-Q4_K_M",
+  "model_path": "/root/autodl-tmp/models/Qwen/Qwen3.8-27B-GGUF/Qwen3.8-27B-UD-Q4_K_M.gguf",
+  "model_revision": "gguf-q4-k-m",
+  "backend": "llama-server",
+  "dataset": "negdisj",
+  "surface": "formal",
+  "n": 1200,
+  "prompt_version": "v3.0",
+  "prompt_sha256": "10715ee06ba18117ebf65d10321ae8300cdd76c41e903a887f48c2c890c5151f",
+  "max_new_tokens": 8,
+  "do_sample": false,
+  "enable_thinking": false,
+  "seed": 20261116,
+  "correct": 606,
+  "accuracy": 0.505,
+  "macro_f1": 0.4578526104596015,
+  "invalid_output": 0,
+  "failed": 0,
+  "finished_at": "2026-11-26T01:40:01Z"
+}

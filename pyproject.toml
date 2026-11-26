@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "negdisj"
+version = "0.1.0"
+description = "Negated-disjunction (negdisj) A–D families, controls, eval, and mechanistic pilot"
+requires-python = ">=3.10"
+dependencies = [
+    "z3-solver>=4.12",
+    "PyYAML>=6",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+eval = ["matplotlib>=3.7", "torch", "transformers"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+negpilot = ["v2eval/prompts/*.txt"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "mechanistic_pilot_v1_1/src"]
+testpaths = ["tests", "mechanistic_pilot_v1_1/tests"]

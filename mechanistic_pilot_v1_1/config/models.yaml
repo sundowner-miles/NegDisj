@@ -1,0 +1,31 @@
+# Paths were read from this machine. Names in the brief say Instruct;
+# the local directories are the base Qwen3.5 releases, not a separate Instruct tree.
+models:
+  - id: qwen35-4b
+    display: Qwen3.5-4B
+    requested_name: Qwen3.5-4B-Instruct
+    path: /root/autodl-tmp/models/Qwen/Qwen3.5-4B
+    backend: transformers
+    dtype: bfloat16
+    quantization: none
+  - id: qwen35-9b
+    display: Qwen3.5-9B
+    requested_name: Qwen3.5-9B-Instruct
+    path: /root/autodl-tmp/models/Qwen/Qwen3.5-9B
+    backend: transformers
+    dtype: bfloat16
+    quantization: none
+  - id: qwen38-27b
+    display: Qwen3.8-27B
+    requested_name: Qwen3.8-27B-UD-Q4_K_M
+    path: /root/autodl-tmp/models/Qwen/Qwen3.8-27B-GGUF/Qwen3.8-27B-UD-Q4_K_M.gguf
+    backend: llama-server
+    dtype: UNKNOWN
+    quantization: Q4_K_M
+generation:
+  do_sample: false
+  temperature_recorded: 0
+  max_new_tokens: 8
+  enable_thinking: false
+  thinking_switch: chat_template_kwargs.enable_thinking
+  seed: 20261116

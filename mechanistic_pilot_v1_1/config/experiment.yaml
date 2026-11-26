@@ -1,0 +1,12 @@
+name: mechanistic-pilot-v1.1
+phase: preparation
+seed: 20261122
+n_families: 50
+surface: formal
+source_jsonl: data/negdisj/formal_families300.jsonl
+cases: [A, B]
+expected_labels:
+  A: TRUE
+  B: UNKNOWN
+bootstrap_replicates: 1000
+outputs_are_empty_until_formal_run: true

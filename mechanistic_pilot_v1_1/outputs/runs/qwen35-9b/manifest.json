@@ -1,0 +1,66 @@
+{
+  "model_id": "qwen35-9b",
+  "path": "/root/autodl-tmp/models/Qwen/Qwen3.5-9B",
+  "default_attention": "sdpa",
+  "generation_attention": "sdpa",
+  "residual_attention": "sdpa",
+  "eager_consistency": [
+    {
+      "sample_id": "f000291-A",
+      "default_output": "TRUE\n",
+      "eager_output": "TRUE\n",
+      "same": true
+    },
+    {
+      "sample_id": "f000258-A",
+      "default_output": "TRUE\n",
+      "eager_output": "TRUE\n",
+      "same": true
+    },
+    {
+      "sample_id": "f000291-B",
+      "default_output": "TRUE\n",
+      "eager_output": "TRUE\n",
+      "same": true
+    },
+    {
+      "sample_id": "f000258-B",
+      "default_output": "TRUE\n",
+      "eager_output": "TRUE\n",
+      "same": true
+    }
+  ],
+  "eager_matches": 4,
+  "eager_checked": 4,
+  "label_token_ids": {
+    "TRUE": {
+      "bare": [
+        19986
+      ],
+      "space": [
+        7957
+      ]
+    },
+    "FALSE": {
+      "bare": [
+        29362
+      ],
+      "space": [
+        7585
+      ]
+    },
+    "UNKNOWN": {
+      "bare": [
+        49649
+      ],
+      "space": [
+        59322
+      ]
+    }
+  },
+  "normalization": "block output, then the final Qwen3_5RMSNorm (x * rsqrt * (1 + weight)), then lm_head",
+  "primary_label_variant": "bare token after the newline that ends the chat prompt",
+  "started_at": "2026-11-23T00:44:40Z",
+  "finished_at": "2026-11-23T00:46:30Z",
+  "attention_source_counts": {}
+}
