@@ -14,6 +14,7 @@
 | `04_attention_sink/` | Cumulative Attention Ablation（adapted）代码、结果、图、报告 |
 | `shared_src/negpilot/` | 上述脚本依赖的最小 `negpilot` 快照 |
 | `docs/ORIGINS.md` | 与原仓库路径对照 |
+| `docs/AGENT_DEPLOY.md` | **新服务器迁移/部署说明（给 agent 逐步执行）** |
 
 ## 实验链条
 
