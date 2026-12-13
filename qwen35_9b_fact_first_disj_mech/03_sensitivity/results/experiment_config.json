@@ -1,0 +1,45 @@
+{
+  "models": {
+    "qwen35-4b": "/root/autodl-tmp/models/Qwen/Qwen3.5-4B",
+    "qwen35-9b": "/root/autodl-tmp/models/Qwen/Qwen3.5-9B"
+  },
+  "prompt_path": "/root/autodl-tmp/negdisj/src/negpilot/v2eval/prompts/logical_reasoning_v3_prop_v33.txt",
+  "prompt_version": "v3.3-prop",
+  "prompt_sha256": "51e9a00eb80f40d0ff724d731c71140d37de16d84d133f76c9ddbb842afc7547",
+  "datasets": {
+    "disjunction": {
+      "path": "/root/autodl-tmp/negdisj/data/negdisj/fact_first_8case_prop/formal_families300.jsonl",
+      "sha256": "e0188ba1eeb70d3f1aa44a3465abc7e2f2ff34dc26810ce19f4e799aeeb39318"
+    },
+    "conditional": {
+      "path": "/root/autodl-tmp/negdisj/data/negdisj/fact_first_8case_prop_cond/formal_families300.jsonl",
+      "sha256": "048688ac33f490bf42d42c817823a9068c48051748170efcdf9413d8911f1857"
+    }
+  },
+  "dtype": "bfloat16",
+  "inference": {
+    "do_sample": false,
+    "use_cache": false,
+    "generation": false,
+    "attention_mask": "all ones"
+  },
+  "hidden_state": {
+    "sites": [
+      "query_atom",
+      "prompt_end"
+    ],
+    "query_aggregation": "last overlapping token of the query span",
+    "layers": "embed, 32 decoder-block outputs, final RMSNorm",
+    "saved_dtype": "float16"
+  },
+  "bootstrap": {
+    "n": 2000,
+    "seed": 20261210,
+    "cluster": "family_id"
+  },
+  "epsilon": 1e-08,
+  "reference": "same case, same query letter, next family id; not a strict surface baseline",
+  "strict_surface_pairs": 0,
+  "transformers": "5.23.0",
+  "n_tests": 1024
+}

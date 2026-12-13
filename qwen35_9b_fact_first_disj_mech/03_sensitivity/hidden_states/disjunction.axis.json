@@ -1,0 +1,59 @@
+{
+  "model": "qwen35-9b",
+  "form": "disjunction",
+  "shape": [
+    2400,
+    34,
+    2,
+    4096
+  ],
+  "dtype": "float16",
+  "axis": {
+    "sample": "family major, cases A-H follow extraction_index.csv",
+    "layer": [
+      "embed",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention",
+      "final_norm"
+    ],
+    "site": [
+      "query_atom",
+      "prompt_end"
+    ],
+    "hidden": "language model hidden size"
+  },
+  "source_dtype": "bfloat16",
+  "block_definition": "decoder layer output after the residual MLP add, before the next layer",
+  "embed_definition": "embed_tokens output, before layer 0",
+  "final_norm_definition": "language_model.norm output"
+}

@@ -1,0 +1,30 @@
+You are solving a propositional logic entailment classification task.
+
+Use standard classical propositional logic.
+
+The knowledge base consists of atomic propositions and formulas built using standard classical logical connectives, including negation (¬), conjunction (∧), disjunction (∨), and material implication (→).
+
+There are no individuals, variables, or quantifiers.
+
+Determine the logical status of the query relative to the supplied knowledge base.
+
+Use only the supplied knowledge base. Do not introduce external facts or assumptions.
+
+TRUE: The knowledge base is satisfiable and logically entails the query.
+
+FALSE: The knowledge base is satisfiable and logically entails the negation of the query.
+
+UNKNOWN: Either the knowledge base is unsatisfiable, or it is satisfiable but entails neither the query nor its negation.
+
+Knowledge Base:
+{knowledge_base}
+
+Query:
+{query}
+
+The entire reply must be one word and nothing else. Do not explain, do not show steps, and do not add punctuation.
+
+Output exactly one of:
+TRUE
+FALSE
+UNKNOWN

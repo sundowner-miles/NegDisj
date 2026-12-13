@@ -1,0 +1,15 @@
+model,slug,form,determined_accuracy,unknown_accuracy,mean_sensitivity,peak_sensitivity,peak_layer,last_sensitivity,n_layers,mean_us_ut,mean_us_uf,note
+Qwen3.5-4B,qwen35-4b,disjunction,0.513333,0.174167,0.745729,0.963333,17,0.833333,32,0.811562,0.768385,
+Qwen3.5-4B,qwen35-4b,conditional,0.907500,0.015833,0.742708,0.903333,21,0.883333,32,0.877396,0.740938,
+Qwen3.5-9B,qwen35-9b,disjunction,0.945000,0.010833,0.762083,0.960000,17,0.926667,32,0.804427,0.743542,
+Qwen3.5-9B,qwen35-9b,conditional,0.825833,0.000000,0.735104,0.920000,23,0.903333,32,0.842760,0.758333,
+Qwen3.8-27B,qwen38-27b,disjunction,1.000000,0.359167,,,,,,,,只有 GGUF，不能读取逐层隐藏状态
+Qwen3.8-27B,qwen38-27b,conditional,0.987500,0.280000,,,,,,,,只有 GGUF，不能读取逐层隐藏状态
+Gemma3-4B,gemma3-4b,disjunction,0.681667,0.002500,0.775098,0.983333,15,0.733333,34,0.783284,0.875833,
+Gemma3-4B,gemma3-4b,conditional,0.746667,0.002500,0.754216,0.906667,18,0.816667,34,0.762255,0.839559,
+Gemma3-12B,gemma3-12b,disjunction,0.719167,0.140000,0.966944,1.000000,0,0.886667,48,0.939132,0.964583,
+Gemma3-12B,gemma3-12b,conditional,0.975000,0.050000,0.934167,1.000000,0,0.880000,48,0.933611,0.928368,
+Mistral-7B,mistral7b,disjunction,0.530833,0.253333,0.831458,1.000000,1,0.533333,32,0.860260,0.888073,
+Mistral-7B,mistral7b,conditional,0.888333,0.140000,0.814688,1.000000,1,0.596667,32,0.858750,0.847865,
+Llama-3.1-8B,llama31-8b,disjunction,0.468333,0.622500,,,,,,,,本地没有权重
+Llama-3.1-8B,llama31-8b,conditional,0.540000,0.490000,,,,,,,,本地没有权重

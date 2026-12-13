@@ -1,0 +1,21 @@
+{
+  "model_id": "Qwen/Qwen3.5-9B",
+  "model_path": "/root/autodl-tmp/models/Qwen/Qwen3.5-9B",
+  "model_revision": "modelscope-master-460979c3",
+  "backend": "transformers",
+  "dataset": "negdisj",
+  "surface": "formal",
+  "n": 2400,
+  "prompt_version": "v3.3-prop",
+  "prompt_sha256": "51e9a00eb80f40d0ff724d731c71140d37de16d84d133f76c9ddbb842afc7547",
+  "max_new_tokens": 8,
+  "do_sample": false,
+  "enable_thinking": false,
+  "seed": 20261116,
+  "correct": 1147,
+  "accuracy": 0.47791666666666666,
+  "macro_f1": 0.44402274397507874,
+  "invalid_output": 0,
+  "failed": 0,
+  "finished_at": "2026-12-07T07:56:39Z"
+}

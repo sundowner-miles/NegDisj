@@ -1,0 +1,103 @@
+{
+  "n": 480,
+  "accuracy": 0.4583333333333333,
+  "recall": {
+    "TRUE": 0.9583333333333334,
+    "FALSE": 0.875,
+    "UNKNOWN": 0.0
+  },
+  "precision": {
+    "TRUE": 0.6216216216216216,
+    "FALSE": 0.3559322033898305,
+    "UNKNOWN": 0.0
+  },
+  "f1": {
+    "TRUE": 0.7540983606557377,
+    "FALSE": 0.5060240963855422,
+    "UNKNOWN": 0.0
+  },
+  "macro_f1": 0.42004081901375995,
+  "invalid": 0,
+  "confusion": {
+    "TRUE": {
+      "TRUE": 115,
+      "FALSE": 5,
+      "UNKNOWN": 0,
+      "invalid": 0
+    },
+    "FALSE": {
+      "TRUE": 15,
+      "FALSE": 105,
+      "UNKNOWN": 0,
+      "invalid": 0
+    },
+    "UNKNOWN": {
+      "TRUE": 55,
+      "FALSE": 185,
+      "UNKNOWN": 0,
+      "invalid": 0
+    }
+  },
+  "unknown_to_true": 0.22916666666666666,
+  "unknown_to_false": 0.7708333333333334,
+  "unknown_to_unknown": 0.0,
+  "determined_to_unknown": 0.0,
+  "case": {
+    "A": {
+      "n": 60,
+      "gold": "TRUE",
+      "accuracy": 0.9166666666666666,
+      "unknown_n": 0,
+      "unknown_recall": null
+    },
+    "B": {
+      "n": 60,
+      "gold": "UNKNOWN",
+      "accuracy": 0.0,
+      "unknown_n": 60,
+      "unknown_recall": 0.0
+    },
+    "C": {
+      "n": 60,
+      "gold": "UNKNOWN",
+      "accuracy": 0.0,
+      "unknown_n": 60,
+      "unknown_recall": 0.0
+    },
+    "D": {
+      "n": 60,
+      "gold": "FALSE",
+      "accuracy": 0.7833333333333333,
+      "unknown_n": 0,
+      "unknown_recall": null
+    },
+    "E": {
+      "n": 60,
+      "gold": "UNKNOWN",
+      "accuracy": 0.0,
+      "unknown_n": 60,
+      "unknown_recall": 0.0
+    },
+    "F": {
+      "n": 60,
+      "gold": "TRUE",
+      "accuracy": 1.0,
+      "unknown_n": 0,
+      "unknown_recall": null
+    },
+    "G": {
+      "n": 60,
+      "gold": "FALSE",
+      "accuracy": 0.9666666666666667,
+      "unknown_n": 0,
+      "unknown_recall": null
+    },
+    "H": {
+      "n": 60,
+      "gold": "UNKNOWN",
+      "accuracy": 0.0,
+      "unknown_n": 60,
+      "unknown_recall": 0.0
+    }
+  }
+}

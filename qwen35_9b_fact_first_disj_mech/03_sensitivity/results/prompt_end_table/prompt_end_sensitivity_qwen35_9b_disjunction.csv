@@ -1,0 +1,2 @@
+model,slug,form,determined_accuracy,unknown_accuracy,mean_sensitivity,peak_sensitivity,peak_layer,last_sensitivity,n_layers,mean_us_ut,mean_us_uf,note
+Qwen3.5-9B,qwen35-9b,disjunction,0.945000,0.010833,0.762083,0.960000,17,0.926667,32,0.804427,0.743542,

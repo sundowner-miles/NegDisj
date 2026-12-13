@@ -1,0 +1,4 @@
+# Large extracted tensors; keep locally / hard-link from reports/underdet_sensitivity
+**/hidden_states/*.npy
+__pycache__/
+*.py[cod]

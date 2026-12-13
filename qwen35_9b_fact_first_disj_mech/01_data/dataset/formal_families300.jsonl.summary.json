@@ -1,0 +1,26 @@
+{
+  "generator_version": "negdisj-abcdefgh-v1-fact-first-prop",
+  "source": "/root/autodl-tmp/negdisj/data/negdisj/fact_first_8case/formal_families300.jsonl",
+  "preview": false,
+  "source_letter_pairs": 232,
+  "resampled_letter_pairs": 68,
+  "logic": "propositional",
+  "kb_order": "fact_then_rule",
+  "rows": 2400,
+  "families": 300,
+  "labels": {
+    "TRUE": 600,
+    "UNKNOWN": 1200,
+    "FALSE": 600
+  },
+  "cases": {
+    "A": 300,
+    "B": 300,
+    "C": 300,
+    "D": 300,
+    "E": 300,
+    "F": 300,
+    "G": 300,
+    "H": 300
+  }
+}
